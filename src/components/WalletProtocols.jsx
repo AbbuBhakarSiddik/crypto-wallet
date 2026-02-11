@@ -33,6 +33,10 @@ function WalletProtocols() {
           <b>Test Network Only:</b>  
           This application uses Sepolia Testnet. No real money is involved.
         </li>
+         <li>
+          <b>Developer:</b>  
+          Abbu Bhakar Siddik
+        </li>
       </ul>
     </div>
   );
