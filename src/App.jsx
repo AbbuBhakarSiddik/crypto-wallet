@@ -152,7 +152,7 @@ function App() {
         </div>
       )}
 
-      {/* Wallet Transaction History */}
+      {/* Wallet Transaction History */} 
       {wallet && transactions.length > 0 && (
         <div className="card">
           <h3>All Transactions by This Wallet</h3>
