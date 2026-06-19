@@ -1,16 +1,56 @@
-# React + Vite
+# ♦ Crypto Wallet & Transaction Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, non-custodial cryptocurrency wallet built with React, Vite, and ethers.js. This application allows users to generate an Ethereum wallet, view their balance, send Ethereum (ETH) on the Sepolia Testnet, and track their local transaction history.
 
-Currently, two official plugins are available:
+## 🌟 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Wallet Generation**: Creates a single, non-custodial wallet for the user using `ethers.Wallet.createRandom()`.
+- **Local Storage**: The wallet's private key and transaction history are securely stored in the browser's `localStorage` to persist data across page reloads.
+- **Sepolia Testnet Integration**: Uses Infura RPC to connect to the Ethereum Sepolia Testnet, so no real money is involved.
+- **Check Balance**: Automatically fetches and displays the current ETH balance of the generated wallet.
+- **Send ETH**: Allows users to transfer test ETH to any valid Ethereum address. Transactions are signed locally before being broadcasted.
+- **Transaction History**: Keeps a local record of all outgoing transactions initiated from the wallet and provides direct links to verify them on Sepolia Etherscan.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend Framework**: React 19
+- **Build Tool**: Vite
+- **Web3 Library**: [ethers.js (v6)](https://docs.ethers.org/v6/)
+- **Network**: Ethereum Sepolia Testnet (via Infura)
 
-## Expanding the ESLint configuration
+## 📘 How It Works
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **One Wallet per User**: This system creates a single non-custodial wallet for each user. Creating a new wallet will replace the existing one.
+2. **Private Key Responsibility**: Your private key is generated and stored locally in your browser. If you lose it, the wallet cannot be recovered.
+3. **Transaction Protocol**: All transactions are signed locally using your private key and broadcast directly to the Ethereum Sepolia test network.
+4. **Transaction History**: Transactions initiated by this wallet are stored locally and displayed instantly. Each transaction can be verified on Sepolia Etherscan.
+5. **Test Network Only**: This application uses Sepolia Testnet. No real money is involved. You can get test ETH from a Sepolia faucet.
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) installed on your machine.
+
+### Installation
+
+1. Clone the repository and navigate to the project directory:
+   ```bash
+   cd crypto-wallet
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open your browser and navigate to the local server address (usually `http://localhost:5173`).
+
+## ⚠️ Disclaimer
+
+This is a minimal educational project built for the Sepolia Testnet. **Do not use this wallet or its private keys on the Ethereum Mainnet** with real funds, as the private keys are stored in plaintext in the browser's local storage which is not suitable for high-security production environments.
