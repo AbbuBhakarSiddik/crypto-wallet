@@ -1,6 +1,8 @@
 # ♦ Crypto Wallet & Transaction Explorer
 
 A simple, non-custodial cryptocurrency wallet built with React, Vite, and ethers.js. This application allows users to generate an Ethereum wallet, view their balance, send Ethereum (ETH) on the Sepolia Testnet, and track their local transaction history.
+<img width="1393" height="850" alt="Screenshot 2026-06-19 191146" src="https://github.com/user-attachments/assets/ef724049-e38f-4309-ba41-9be9f29f17f4" />
+<img width="1683" height="882" alt="Screenshot 2026-06-19 191233" src="https://github.com/user-attachments/assets/5b92fc53-1749-4f2b-b606-11fbefbdff8e" />
 
 ## 🌟 Features
 
